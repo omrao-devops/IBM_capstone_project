@@ -19,3 +19,15 @@ This capstone project / repository was created as part of IBM's DevOps and Softw
 -> Add all tasks in the columns
 -> Output:
 ![alt text](image-1.png)
+
+-> Step 3:
+-> Setup the virtual env in the codebase.
+-> Install all the dependency and libraries required for this project.
+-> Create __init__ files in service folders.
+-> Output: 
+![alt text](image-2.png)
+
+
+## Github Repository and virtual env setup planner :
+
+![alt text](image-3.png)
