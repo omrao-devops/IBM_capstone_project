@@ -29,7 +29,7 @@ class ProductionConfig(Config):
 
 
 # Optional helper for dynamic loading
-config_by_name = {
+configByName = {
     "development": DevelopmentConfig,
     "testing": TestingConfig,
     "production": ProductionConfig,
